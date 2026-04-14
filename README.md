@@ -46,6 +46,3 @@ If deployed with GitHub Pages, your link will look like:
 This project currently uses JavaScript `eval()` for expression evaluation in `script.js`.  
 For production apps, consider replacing it with a safer expression parser.
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
